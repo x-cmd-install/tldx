@@ -63,12 +63,23 @@
     - syl@sperg.net
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: tldx
   visiblename: tldx
   version: 1.6.0
   origversion: null
   status: outdated
+  summary: Domain availability research tool
+  maintainers:
+    - syl@sperg.net
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: tldx
+  visiblename: tldx
+  version: 1.6.1
+  origversion: null
+  status: newest
   summary: Domain availability research tool
   maintainers:
     - syl@sperg.net
