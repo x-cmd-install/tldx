@@ -37,7 +37,7 @@ Total: **14,754** lines of code across **58** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,942 · **Forks**: 84 · **Open issues**: 32 · **Contributors**: 5
+- **Stars**: 1,943 · **Forks**: 85 · **Open issues**: 32 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **14,754** lines of code across **58** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 1 | 6 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 1 | 5 | 6 | 1 | 0 | 6 |
-| 90d | 2026-09-12 | 1 | 9 | 6 | 1 | 0 | 11 |
-| last180d | 2026-06-14 | 2 | 25 | 6 | 2 | 1 | 28 |
-| 360d | 2025-12-16 | 8 | 58 | 6 | 6 | 1 | 85 |
-| last720d | 2024-12-21 | 18 | 110 | 6 | 29 | 3 | 233 |
+| 30d | 2026-11-12 | 1 | 1 | 6 | 0 | 0 | 2 |
+| last60d | 2026-10-13 | 1 | 5 | 6 | 1 | 0 | 6 |
+| 90d | 2026-09-13 | 1 | 8 | 6 | 1 | 0 | 11 |
+| last180d | 2026-06-15 | 2 | 25 | 6 | 2 | 1 | 28 |
+| 360d | 2025-12-17 | 8 | 58 | 6 | 6 | 1 | 85 |
+| last720d | 2024-12-22 | 18 | 110 | 6 | 29 | 3 | 233 |
 
 ## Release assets
 
@@ -66,6 +66,15 @@ Total: **14,754** lines of code across **58** files in the top 5 languages.
 | [tldx_1.6.1_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
 | [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_checksums.txt) | 576 B | `other` |
 
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/tldx). **3** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.6.1` | ✅ latest |
+| Nix unstable | `1.6.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tldx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +84,4 @@ Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:30:14Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:29:03Z._
