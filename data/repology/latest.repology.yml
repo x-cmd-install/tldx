@@ -27,7 +27,7 @@
   binname: tldx
   visiblename: dns/tldx
   version: 1.6.1
-  origversion: null
+  origversion: 1.6.1_1
   status: newest
   summary: Domain Availability Research Tool
   maintainers:
