@@ -14,11 +14,11 @@ x install tldx
 
 ## Code insight
 
-Total: **14,754** lines of code across **58** files in the top 5 languages.
+Total: **14,987** lines of code across **58** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,259 | 195 | 1,578 | 53 |
+| Go | 8,492 | 198 | 1,613 | 53 |
 | Json | 6,476 | 0 | 0 | 2 |
 | Makefile | 19 | 0 | 8 | 1 |
 | Markdown | 0 | 543 | 257 | 2 |
@@ -32,27 +32,27 @@ Total: **14,754** lines of code across **58** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.1` (2026-11-15)
-- **Last commit**: 2026-11-15
+- **Last commit**: 2026-12-13
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,943 · **Forks**: 85 · **Open issues**: 32 · **Contributors**: 5
+- **Stars**: 1,942 · **Forks**: 85 · **Open issues**: 32 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 110 · **Open PRs**: 6 · **Closed issues**: 29 · **Open issues**: 3 · **Commits**: 238
+- **Releases**: 18 · **Merged PRs**: 115 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 3 · **Commits**: 243
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 1 | 6 | 0 | 0 | 2 |
-| last60d | 2026-10-13 | 1 | 5 | 6 | 1 | 0 | 6 |
-| 90d | 2026-09-13 | 1 | 8 | 6 | 1 | 0 | 11 |
-| last180d | 2026-06-15 | 2 | 25 | 6 | 2 | 1 | 28 |
-| 360d | 2025-12-17 | 8 | 58 | 6 | 6 | 1 | 85 |
-| last720d | 2024-12-22 | 18 | 110 | 6 | 29 | 3 | 233 |
+| 30d | 2026-11-13 | 1 | 6 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-14 | 1 | 10 | 0 | 1 | 0 | 11 |
+| 90d | 2026-09-14 | 1 | 13 | 0 | 1 | 0 | 16 |
+| last180d | 2026-06-16 | 2 | 30 | 0 | 2 | 1 | 31 |
+| 360d | 2025-12-18 | 8 | 63 | 0 | 6 | 1 | 90 |
+| last720d | 2024-12-23 | 18 | 115 | 0 | 29 | 3 | 238 |
 
 ## Release assets
 
@@ -66,15 +66,6 @@ Total: **14,754** lines of code across **58** files in the top 5 languages.
 | [tldx_1.6.1_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
 | [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_checksums.txt) | 576 B | `other` |
 
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/tldx). **3** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.6.1` | ✅ latest |
-| Nix unstable | `1.6.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tldx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +75,4 @@ Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:29:03Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:57:05Z._
