@@ -14,14 +14,15 @@ x install tldx
 
 ## Code insight
 
-Total: **14,987** lines of code across **58** files in the top 5 languages.
+Total: **15,191** lines of code across **59** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 8,492 | 198 | 1,613 | 53 |
-| Json | 6,476 | 0 | 0 | 2 |
-| Makefile | 19 | 0 | 8 | 1 |
-| Markdown | 0 | 543 | 257 | 2 |
+| Json | 6,477 | 0 | 0 | 2 |
+| Python | 169 | 1 | 30 | 2 |
+| JavaScript | 27 | 0 | 7 | 1 |
+| Makefile | 26 | 0 | 8 | 1 |
 
 ## Source
 
@@ -32,27 +33,27 @@ Total: **14,987** lines of code across **58** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.1` (2026-11-15)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-17
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,943 · **Forks**: 85 · **Open issues**: 32 · **Contributors**: 6
+- **Stars**: 1,944 · **Forks**: 86 · **Open issues**: 32 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 115 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 3 · **Commits**: 243
+- **Releases**: 18 · **Merged PRs**: 117 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 3 · **Commits**: 245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 5 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-16 | 1 | 10 | 1 | 1 | 0 | 11 |
-| 90d | 2026-09-16 | 1 | 13 | 1 | 1 | 0 | 16 |
-| last180d | 2026-06-18 | 2 | 28 | 1 | 2 | 1 | 31 |
-| 360d | 2025-12-20 | 8 | 63 | 1 | 6 | 1 | 90 |
-| last720d | 2024-12-25 | 18 | 115 | 1 | 29 | 3 | 238 |
+| 30d | 2026-11-18 | 0 | 7 | 1 | 0 | 0 | 7 |
+| last60d | 2026-10-19 | 1 | 11 | 1 | 1 | 0 | 13 |
+| 90d | 2026-09-19 | 1 | 15 | 1 | 1 | 0 | 18 |
+| last180d | 2026-06-21 | 2 | 30 | 1 | 2 | 1 | 33 |
+| 360d | 2025-12-23 | 8 | 65 | 1 | 6 | 1 | 92 |
+| last720d | 2024-12-28 | 18 | 117 | 1 | 29 | 3 | 240 |
 
 ## Release assets
 
@@ -75,4 +76,4 @@ Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:31Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:02:22Z._
