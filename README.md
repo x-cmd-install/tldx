@@ -14,15 +14,15 @@ x install tldx
 
 ## Code insight
 
-Total: **15,191** lines of code across **59** files in the top 5 languages.
+Total: **25,962** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,492 | 198 | 1,613 | 53 |
-| Json | 6,477 | 0 | 0 | 2 |
+| Json | 12,877 | 0 | 0 | 3 |
+| Go | 12,856 | 222 | 2,044 | 83 |
 | Python | 169 | 1 | 30 | 2 |
+| Makefile | 31 | 1 | 10 | 1 |
 | JavaScript | 27 | 0 | 7 | 1 |
-| Makefile | 26 | 0 | 8 | 1 |
 
 ## Source
 
@@ -32,40 +32,40 @@ Total: **15,191** lines of code across **59** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.6.1` (2026-11-15)
-- **Last commit**: 2026-12-17
+- **Latest**: `v1.7.0` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,944 · **Forks**: 86 · **Open issues**: 32 · **Contributors**: 6
+- **Stars**: 1,942 · **Forks**: 86 · **Open issues**: 32 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 117 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 3 · **Commits**: 245
+- **Releases**: 19 · **Merged PRs**: 118 · **Open PRs**: 0 · **Closed issues**: 30 · **Open issues**: 2 · **Commits**: 247
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 7 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-19 | 1 | 11 | 1 | 1 | 0 | 13 |
-| 90d | 2026-09-19 | 1 | 15 | 1 | 1 | 0 | 18 |
-| last180d | 2026-06-21 | 2 | 30 | 1 | 2 | 1 | 33 |
-| 360d | 2025-12-23 | 8 | 65 | 1 | 6 | 1 | 92 |
-| last720d | 2024-12-28 | 18 | 117 | 1 | 29 | 3 | 240 |
+| 30d | 2026-11-19 | 1 | 8 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-20 | 2 | 12 | 0 | 1 | 0 | 15 |
+| 90d | 2026-09-20 | 2 | 16 | 0 | 1 | 0 | 20 |
+| last180d | 2026-06-22 | 3 | 31 | 0 | 3 | 0 | 35 |
+| 360d | 2025-12-24 | 9 | 66 | 0 | 7 | 0 | 94 |
+| last720d | 2024-12-29 | 19 | 118 | 0 | 30 | 2 | 242 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tldx_1.6.1_darwin_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_darwin_amd64.tar.gz) | 5.3 MiB | `native/darwin/x64` |
-| [tldx_1.6.1_darwin_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
-| [tldx_1.6.1_linux_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_linux_amd64.tar.gz) | 5.2 MiB | `native/linux/x64` |
-| [tldx_1.6.1_linux_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_linux_arm64.tar.gz) | 4.7 MiB | `native/linux/arm64` |
-| [tldx_1.6.1_windows_amd64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_amd64.zip) | 5.3 MiB | `native/win/x64` |
-| [tldx_1.6.1_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
-| [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_checksums.txt) | 576 B | `other` |
+| [tldx_1.7.0_darwin_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_darwin_amd64.tar.gz) | 5.6 MiB | `native/darwin/x64` |
+| [tldx_1.7.0_darwin_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_darwin_arm64.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
+| [tldx_1.7.0_linux_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_linux_amd64.tar.gz) | 5.6 MiB | `native/linux/x64` |
+| [tldx_1.7.0_linux_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_linux_arm64.tar.gz) | 5.0 MiB | `native/linux/arm64` |
+| [tldx_1.7.0_windows_amd64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_amd64.zip) | 5.6 MiB | `native/win/x64` |
+| [tldx_1.7.0_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_arm64.zip) | 5.0 MiB | `native/win/arm64` |
+| [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_checksums.txt) | 576 B | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:02:22Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:17:17Z._

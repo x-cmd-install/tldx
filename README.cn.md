@@ -14,15 +14,15 @@ x install tldx
 
 ## 代码洞察
 
-合计: **15,191** 行代码（覆盖前 5 种语言、共 **59** 个文件）。
+合计: **25,962** 行代码（覆盖前 5 种语言、共 **90** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 8,492 | 198 | 1,613 | 53 |
-| Json | 6,477 | 0 | 0 | 2 |
+| Json | 12,877 | 0 | 0 | 3 |
+| Go | 12,856 | 222 | 2,044 | 83 |
 | Python | 169 | 1 | 30 | 2 |
+| Makefile | 31 | 1 | 10 | 1 |
 | JavaScript | 27 | 0 | 7 | 1 |
-| Makefile | 26 | 0 | 8 | 1 |
 
 ## 源代码
 
@@ -32,40 +32,40 @@ x install tldx
 
 ## 发布
 
-- **最新版本**: `v1.6.1` (2026-11-15)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v1.7.0` (2026-12-18)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 1,944 · **Fork**: 86 · **开放 issue**: 32 · **贡献者**: 6
+- **Star**: 1,942 · **Fork**: 86 · **开放 issue**: 32 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 117 · **开放 PR**: 1 · **已关闭 issue**: 29 · **开放 issue**: 3 · **提交数**: 245
+- **发布数**: 19 · **已合并 PR**: 118 · **开放 PR**: 0 · **已关闭 issue**: 30 · **开放 issue**: 2 · **提交数**: 247
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 7 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-19 | 1 | 11 | 1 | 1 | 0 | 13 |
-| 90d | 2026-09-19 | 1 | 15 | 1 | 1 | 0 | 18 |
-| last180d | 2026-06-21 | 2 | 30 | 1 | 2 | 1 | 33 |
-| 360d | 2025-12-23 | 8 | 65 | 1 | 6 | 1 | 92 |
-| last720d | 2024-12-28 | 18 | 117 | 1 | 29 | 3 | 240 |
+| 30d | 2026-11-19 | 1 | 8 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-20 | 2 | 12 | 0 | 1 | 0 | 15 |
+| 90d | 2026-09-20 | 2 | 16 | 0 | 1 | 0 | 20 |
+| last180d | 2026-06-22 | 3 | 31 | 0 | 3 | 0 | 35 |
+| 360d | 2025-12-24 | 9 | 66 | 0 | 7 | 0 | 94 |
+| last720d | 2024-12-29 | 19 | 118 | 0 | 30 | 2 | 242 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tldx_1.6.1_darwin_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_darwin_amd64.tar.gz) | 5.3 MiB | `native/darwin/x64` |
-| [tldx_1.6.1_darwin_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
-| [tldx_1.6.1_linux_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_linux_amd64.tar.gz) | 5.2 MiB | `native/linux/x64` |
-| [tldx_1.6.1_linux_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_linux_arm64.tar.gz) | 4.7 MiB | `native/linux/arm64` |
-| [tldx_1.6.1_windows_amd64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_amd64.zip) | 5.3 MiB | `native/win/x64` |
-| [tldx_1.6.1_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
-| [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_checksums.txt) | 576 B | `other` |
+| [tldx_1.7.0_darwin_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_darwin_amd64.tar.gz) | 5.6 MiB | `native/darwin/x64` |
+| [tldx_1.7.0_darwin_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_darwin_arm64.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
+| [tldx_1.7.0_linux_amd64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_linux_amd64.tar.gz) | 5.6 MiB | `native/linux/x64` |
+| [tldx_1.7.0_linux_arm64.tar.gz](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_linux_arm64.tar.gz) | 5.0 MiB | `native/linux/arm64` |
+| [tldx_1.7.0_windows_amd64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_amd64.zip) | 5.6 MiB | `native/win/x64` |
+| [tldx_1.7.0_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_arm64.zip) | 5.0 MiB | `native/win/arm64` |
+| [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_checksums.txt) | 576 B | `other` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ tldx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T06:02:24Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T06:17:18Z._
