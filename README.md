@@ -14,46 +14,46 @@ x install tldx
 
 ## Code insight
 
-Total: **25,962** lines of code across **90** files in the top 5 languages.
+Total: **31,217** lines of code across **95** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 12,877 | 0 | 0 | 3 |
-| Go | 12,856 | 222 | 2,044 | 83 |
-| Python | 169 | 1 | 30 | 2 |
-| Makefile | 31 | 1 | 10 | 1 |
-| JavaScript | 27 | 0 | 7 | 1 |
+| Json | 17,814 | 0 | 0 | 6 |
+| Go | 12,855 | 222 | 2,044 | 83 |
+| Python | 171 | 1 | 30 | 2 |
+| Css | 168 | 0 | 32 | 1 |
+| TypeScript | 133 | 3 | 15 | 3 |
 
 ## Source
 
 - **Upstream**: <https://github.com/brandonyoungdev/tldx>
-- **Homepage**: <https://brandonyoung.dev/blog/introducing-tldx/>
+- **Homepage**: <https://tldx.brandonyoung.dev>
 - **License**: Apache-2.0
 
 ## Release
 
 - **Latest**: `v1.7.0` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,943 · **Forks**: 87 · **Open issues**: 32 · **Contributors**: 6
+- **Stars**: 1,944 · **Forks**: 87 · **Open issues**: 33 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 118 · **Open PRs**: 2 · **Closed issues**: 30 · **Open issues**: 2 · **Commits**: 247
+- **Releases**: 19 · **Merged PRs**: 123 · **Open PRs**: 0 · **Closed issues**: 31 · **Open issues**: 2 · **Commits**: 252
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 8 | 2 | 0 | 0 | 9 |
-| last60d | 2026-10-22 | 2 | 12 | 2 | 1 | 0 | 14 |
-| 90d | 2026-09-22 | 2 | 16 | 2 | 1 | 0 | 20 |
-| last180d | 2026-06-24 | 3 | 31 | 2 | 3 | 0 | 34 |
-| 360d | 2025-12-26 | 9 | 66 | 2 | 7 | 0 | 94 |
-| last720d | 2024-12-31 | 19 | 118 | 2 | 30 | 2 | 242 |
+| 30d | 2026-11-22 | 1 | 13 | 0 | 1 | 0 | 14 |
+| last60d | 2026-10-23 | 2 | 17 | 0 | 2 | 0 | 19 |
+| 90d | 2026-09-23 | 2 | 21 | 0 | 2 | 0 | 25 |
+| last180d | 2026-06-25 | 3 | 36 | 0 | 4 | 0 | 39 |
+| 360d | 2025-12-27 | 9 | 71 | 0 | 8 | 0 | 99 |
+| last720d | 2025-01-01 | 19 | 123 | 0 | 31 | 2 | 247 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:19:31Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:05:00Z._
