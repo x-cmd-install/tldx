@@ -48,12 +48,12 @@ x install tldx
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 13 | 0 | 1 | 0 | 14 |
-| last60d | 2026-10-23 | 2 | 17 | 0 | 2 | 0 | 19 |
-| 90d | 2026-09-23 | 2 | 21 | 0 | 2 | 0 | 25 |
-| last180d | 2026-06-25 | 3 | 36 | 0 | 4 | 0 | 39 |
-| 360d | 2025-12-27 | 9 | 71 | 0 | 8 | 0 | 99 |
-| last720d | 2025-01-01 | 19 | 123 | 0 | 31 | 2 | 247 |
+| 30d | 2026-11-23 | 1 | 12 | 0 | 1 | 0 | 14 |
+| last60d | 2026-10-24 | 2 | 17 | 0 | 2 | 0 | 19 |
+| 90d | 2026-09-24 | 2 | 21 | 0 | 2 | 0 | 25 |
+| last180d | 2026-06-26 | 3 | 35 | 0 | 4 | 0 | 39 |
+| 360d | 2025-12-28 | 9 | 71 | 0 | 8 | 0 | 99 |
+| last720d | 2025-01-02 | 19 | 123 | 0 | 31 | 2 | 247 |
 
 ## Release 资产
 
@@ -67,6 +67,15 @@ x install tldx
 | [tldx_1.7.0_windows_arm64.zip](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_1.7.0_windows_arm64.zip) | 5.0 MiB | `native/win/arm64` |
 | [tldx_checksums.txt](https://github.com/brandonyoungdev/tldx/releases/download/v1.7.0/tldx_checksums.txt) | 576 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tldx) 上共有 **8** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.7.0` | ✅ latest |
+| Nix unstable | `1.6.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 tldx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tldx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +85,4 @@ tldx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:05:01Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:59:30Z._
