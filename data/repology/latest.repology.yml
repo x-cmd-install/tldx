@@ -1,33 +1,9 @@
-- repo: aur
-  srcname: tldx
-  binname: tldx
-  visiblename: tldx
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: outdated
-  summary: Domain Availability Research Tool
-  maintainers:
-    - julianxhokaxhiu@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: tldx-bin
-  binname: tldx-bin
-  visiblename: tldx-bin
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: outdated
-  summary: Domain Availability Research Tool
-  maintainers:
-    - julianxhokaxhiu@aur
-  licenses:
-    - Apache-2.0
 - repo: freebsd
   srcname: dns/tldx
   binname: tldx
   visiblename: dns/tldx
-  version: 1.6.1
-  origversion: 1.6.1_1
+  version: 1.7.0
+  origversion: null
   status: newest
   summary: Domain Availability Research Tool
   maintainers:
@@ -37,10 +13,10 @@
 - repo: homebrew
   srcname: tldx
   visiblename: tldx
-  version: 1.6.1
+  version: 1.7.0
   origversion: null
   status: newest
-  summary: Domain Availability Research Tool
+  summary: Generate domain names from keywords and check their availability
 - repo: nix_stable_25_11
   srcname: tldx
   visiblename: tldx
@@ -79,9 +55,33 @@
   visiblename: tldx
   version: 1.6.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Domain availability research tool
   maintainers:
     - syl@sperg.net
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: tldx
+  binname: tldx
+  visiblename: tldx
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: outdated
+  summary: Domain Availability Research Tool
+  maintainers:
+    - julianxhokaxhiu@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: tldx-bin
+  binname: tldx-bin
+  visiblename: tldx-bin
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: outdated
+  summary: Domain Availability Research Tool
+  maintainers:
+    - julianxhokaxhiu@aur
   licenses:
     - Apache-2.0
