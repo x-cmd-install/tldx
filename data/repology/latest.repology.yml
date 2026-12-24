@@ -1,3 +1,27 @@
+- repo: aur
+  srcname: tldx
+  binname: tldx
+  visiblename: tldx
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: outdated
+  summary: Domain Availability Research Tool
+  maintainers:
+    - julianxhokaxhiu@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: tldx-bin
+  binname: tldx-bin
+  visiblename: tldx-bin
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: outdated
+  summary: Domain Availability Research Tool
+  maintainers:
+    - julianxhokaxhiu@aur
+  licenses:
+    - Apache-2.0
 - repo: freebsd
   srcname: dns/tldx
   binname: tldx
@@ -61,7 +85,7 @@
     - syl@sperg.net
   licenses:
     - Apache-2.0
-- repo: aur
+- repo: vaur
   srcname: tldx
   binname: tldx
   visiblename: tldx
@@ -73,7 +97,7 @@
     - julianxhokaxhiu@aur
   licenses:
     - Apache-2.0
-- repo: aur
+- repo: vaur
   srcname: tldx-bin
   binname: tldx-bin
   visiblename: tldx-bin
