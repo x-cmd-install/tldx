@@ -77,9 +77,9 @@
 - repo: nix_unstable
   srcname: tldx
   visiblename: tldx
-  version: 1.6.1
+  version: 1.7.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Domain availability research tool
   maintainers:
     - syl@sperg.net
