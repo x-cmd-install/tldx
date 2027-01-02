@@ -48,12 +48,12 @@ Total: **31,217** lines of code across **95** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 13 | 1 | 1 | 0 | 16 |
-| last60d | 2026-11-02 | 2 | 16 | 1 | 1 | 0 | 19 |
-| 90d | 2026-10-03 | 2 | 22 | 1 | 2 | 0 | 27 |
-| last180d | 2026-07-05 | 3 | 36 | 1 | 4 | 0 | 41 |
-| 360d | 2026-01-06 | 5 | 65 | 1 | 6 | 0 | 77 |
-| last720d | 2025-01-11 | 19 | 124 | 1 | 31 | 2 | 249 |
+| 30d | 2026-12-03 | 1 | 13 | 1 | 1 | 0 | 16 |
+| last60d | 2026-11-03 | 2 | 15 | 1 | 1 | 0 | 19 |
+| 90d | 2026-10-04 | 2 | 22 | 1 | 2 | 0 | 27 |
+| last180d | 2026-07-06 | 3 | 36 | 1 | 4 | 0 | 41 |
+| 360d | 2026-01-07 | 5 | 65 | 1 | 6 | 0 | 77 |
+| last720d | 2025-01-12 | 19 | 124 | 1 | 31 | 2 | 249 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for tldx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:43:44Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:23:12Z._
